@@ -20,9 +20,9 @@ dependencies = [
     "onnx>=1.19.0",
     "packaging>=25.0",
     "pandas==2.2.3",
-    "pyarrow==19.0.1",
+    "pyarrow==23.0.1",
     "safetensors>=0.6.2",
     "setuptools>=80.9.0",
-    "torch==2.6.0",
+    "torch==2.8.0",
     "tqdm==4.67.1",
 ]
