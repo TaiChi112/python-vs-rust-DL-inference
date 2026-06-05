@@ -9,7 +9,7 @@ async-trait = "0.1.89"
 candle-core = "0.9.1"
 candle-nn = "0.9.1"
 diesel = "2.2.12"
-diesel-async = { version = "0.6.1", features = ["postgres", "deadpool"] }
+diesel-async = { version = "0.9.0", features = ["postgres", "deadpool"] }
 dotenvy = "0.15.7"
 env_logger = "0.11.8"
 log = "0.4.28"
